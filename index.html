@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Papua - Surga Kecil yang Jatuh ke Bumi</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">PESONA<span>PAPUA</span></a>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#destinasi">Destinasi</a></li>
+                    <li><a href="#budaya">Budaya & Kuliner</a></li>
+                    <li><a href="#estimasi">Estimasi Biaya</a></li>
+                    <li><a href="#kontak" class="btn-nav">Pesan Trip</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">Eksplorasi Timur Indonesia</span>
+            <h1>Surga Kecil yang Jatuh ke Bumi</h1>
+            <p>Temukan keajaiban alam bawah laut Raja Ampat, kemegahan puncak bersalju Jayawijaya, hingga kekayaan tradisi Suku Dani dan Asmat.</p>
+            <div class="hero-buttons">
+                <a href="#destinasi" class="btn btn-primary">Jelajahi Destinasi</a>
+                <a href="#estimasi" class="btn btn-outline">Hitung Biaya Trip</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTIK SINGKAT -->
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>1.500+</h3>
+                <p>Pulau Eksotis di Raja Ampat</p>
+            </div>
+            <div class="stat-item">
+                <h3>250+</h3>
+                <p>Suku & Bahasa Lokal</p>
+            </div>
+            <div class="stat-item">
+                <h3>4.884 mdpl</h3>
+                <p>Puncak Carstensz Pyramid</p>
+            </div>
+            <div class="stat-item">
+                <h3>75%</h3>
+                <p>Spesies Karang Dunia</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINASI WISATA (DENGAN FILTER) -->
+    <section id="destinasi" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Destinasi Populer</h2>
+                <p>Pilih kategori wisata impian Anda di Tanah Papua</p>
+            </div>
+
+            <!-- Tombol Filter Kategori -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="bahari">Wisata Bahari</button>
+                <button class="filter-btn" data-filter="pegunungan">Pegunungan & Lembah</button>
+                <button class="filter-btn" data-filter="danau">Danau & Taman Nasional</button>
+            </div>
+
+            <!-- Grid Kartu Destinasi -->
+            <div class="destinasi-grid" id="destinasi-list">
+                <!-- Item 1 -->
+                <div class="card" data-category="bahari">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=800&q=80" alt="Raja Ampat">
+                        <span class="tag">Bahari</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Kepulauan Raja Ampat</h3>
+                        <p class="location">📍 Papua Barat Daya</p>
+                        <p>Gugusan pulau karst ikonik seperti Wayag dan Piaynemo dengan keanekaragaman hayati laut terkaya di dunia.</p>
+                        <div class="card-footer">
+                            <span class="price">Mulai Rp 6.500.000</span>
+                            <button class="btn-detail" onclick="bukaModal('Kepulauan Raja Ampat', 'Terletak di jantung segitiga terumbu karang dunia. Aktivitas terbaik: Island hopping ke Piaynemo, snorkeling di Yenbuba, dan melihat burung Cenderawasih di Sawinggrai.', 'Rp 6.500.000 / 4H3M')">Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="card" data-category="pegunungan">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80" alt="Lembah Baliem">
+                        <span class="tag">Pegunungan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Lembah Baliem, Wamena</h3>
+                        <p class="location">📍 Papua Pegunungan</p>
+                        <p>Lembah hijau di ketinggian 1.600 mdpl yang menjadi rumah bagi tradisi otentik Suku Dani, Yali, dan Lani.</p>
+                        <div class="card-footer">
+                            <span class="price">Mulai Rp 5.200.000</span>
+                            <button class="btn-detail" onclick="bukaModal('Lembah Baliem, Wamena', 'Nikmati udara sejuk pegunungan, saksikan Festival Budaya Lembah Baliem, kunjungi Pasir Putih di atas gunung, dan lihat mumi berusia ratusan tahun.', 'Rp 5.200.000 / 3H2M')">Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="card" data-category="danau">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Danau Sentani">
+                        <span class="tag">Danau</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Danau Sentani</h3>
+                        <p class="location">📍 Jayapura, Papua</p>
+                        <p>Danau vulkanik luas di lereng Pegunungan Cyclops dengan puluhan pulau kecil dan seni lukis kulit kayu khas.</p>
+                        <div class="card-footer">
+                            <span class="price">Mulai Rp 2.100.000</span>
+                            <button class="btn-detail" onclick="bukaModal('Danau Sentani', 'Terletak dekat Bandara Sentani. Wisatawan dapat menyusuri danau dengan perahu motor menuju Pulau Asei untuk melihat kerajinan lukisan kulit kayu dan Tugu MacArthur.', 'Rp 2.100.000 / 2H1M')">Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="card" data-category="bahari">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" alt="Teluk Cenderawasih">
+                        <span class="tag">Bahari</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Taman Nasional Teluk Cenderawasih</h3>
+                        <p class="location">📍 Nabire & Teluk Wondama</p>
+                        <p>Taman nasional laut terluas di Indonesia, tempat terbaik untuk berenang langsung bersama Hiu Paus (Whale Shark).</p>
+                        <div class="card-footer">
+                            <span class="price">Mulai Rp 5.800.000</span>
+                            <button class="btn-detail" onclick="bukaModal('Taman Nasional Teluk Cenderawasih', 'Berbeda dengan tempat lain, hiu paus di Kwatisore Nabire muncul sepanjang tahun di sekitar bagan nelayan sehingga sangat mudah ditemui.', 'Rp 5.800.000 / 3H2M')">Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="card" data-category="pegunungan">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Taman Nasional Lorentz">
+                        <span class="tag">Pegunungan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Taman Nasional Lorentz</h3>
+                        <p class="location">📍 Papua Tengah & Pegunungan</p>
+                        <p>Situs Warisan Dunia UNESCO yang membentang dari gletser abadi Puncak Jaya hingga hutan bakau Laut Arafura.</p>
+                        <div class="card-footer">
+                            <span class="price">Mulai Rp 12.000.000</span>
+                            <button class="btn-detail" onclick="bukaModal('Taman Nasional Lorentz', 'Kawasan konservasi terbesar di Asia Tenggara. Menawarkan trekking ekstrem menuju Danau Habema dan jalur pendakian menuju Puncak Carstensz.', 'Rp 12.000.000 / 5H4M')">Detail</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="card" data-category="danau">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Taman Nasional Wasur">
+                        <span class="tag">Taman Nasional</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Taman Nasional Wasur & Musamus</h3>
+                        <p class="location">📍 Merauke, Papua Selatan</p>
+                        <p>Dijuluki "Serengeti-nya Papua" dengan padang sabana luas, sarang semut raksasa (Musamus), dan migrasi burung.</p>
+                        <div class="card-footer">
+                            <span class="price">Mulai Rp 3.400.000</span>
+                            <button class="btn-detail" onclick="bukaModal('Taman Nasional Wasur', 'Lihat langsung Musamus (rumah rayap setinggi hingga 5 meter), satwa kanguru pohon, serta titik nol kilometer paling timur Indonesia di Sota.', 'Rp 3.400.000 / 3H2M')">Detail</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUDAYA & KULINER -->
+    <section id="budaya" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kekayaan Budaya & Kuliner</h2>
+                <p>Mengenal lebih dekat kearifan lokal masyarakat asli Papua</p>
+            </div>
+
+            <div class="culture-grid">
+                <div class="culture-box">
+                    <div class="icon">🥁</div>
+                    <h3>Tifa & Ukiran Asmat</h3>
+                    <p>Alat musik pukul tradisional berbahan kayu lenggua dengan ukiran khas, serta seni pahat kayu Suku Asmat yang mendunia.</p>
+                </div>
+                <div class="culture-box">
+                    <div class="icon">👜</div>
+                    <h3>Noken Warisan UNESCO</h3>
+                    <p>Tas rajutan serat kulit kayu yang dibawa menggunakan kepala. Simbol kehidupan, kedewasaan, dan kemakmuran perempuan Papua.</p>
+                </div>
+                <div class="culture-box">
+                    <div class="icon">🍲</div>
+                    <h3>Papeda & Ikan Kuah Kuning</h3>
+                    <p>Bubur sagu bertekstur kenyal yang disantap bersama ikan tongkol atau mubara berbumbu kunyit segar dan kemangi.</p>
+                </div>
+                <div class="culture-box">
+                    <div class="icon">🔥</div>
+                    <h3>Tradisi Bakar Batu</h3>
+                    <p>Ritual memasak bersama menggunakan batu yang dipanaskan di atas bara api sebagai wujud syukur dan perdamaian antarsuku.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KALKULATOR ESTIMASI BIAYA -->
+    <section id="estimasi" class="section">
+        <div class="container">
+            <div class="calculator-wrapper">
+                <div class="calc-info">
+                    <h2>Simulasi Biaya Perjalanan</h2>
+                    <p>Rencanakan anggaran liburan Anda ke Papua secara transparan berdasarkan destinasi, jumlah peserta, dan durasi hari.</p>
+                    <ul class="calc-benefits">
+                        <li>✔ Termasuk penginapan / homestay lokal</li>
+                        <li>✔ Transportasi lokal & sewa kapal</li>
+                        <li>✔ Pemandu wisata asli Papua berpengalaman</li>
+                        <li>✔ Tiket masuk kawasan konservasi</li>
+                    </ul>
+                </div>
+
+                <div class="calc-form">
+                    <div class="form-group">
+                        <label for="pilih-destinasi">Pilih Destinasi Utama</label>
+                        <select id="pilih-destinasi">
+                            <option value="1800000">Raja Ampat (Rp 1.800.000 / hari / orang)</option>
+                            <option value="1400000">Lembah Baliem Wamena (Rp 1.400.000 / hari / orang)</option>
+                            <option value="1600000">Teluk Cenderawasih Nabire (Rp 1.600.000 / hari / orang)</option>
+                            <option value="950000">Jayapura & Danau Sentani (Rp 950.000 / hari / orang)</option>
+                            <option value="1100000">Merauke & TN Wasur (Rp 1.100.000 / hari / orang)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="jumlah-orang">Jumlah Peserta (Orang)</label>
+                            <input type="number" id="jumlah-orang" value="2" min="1" max="50">
+                        </div>
+                        <div class="form-group">
+                            <label for="durasi-hari">Durasi (Hari)</label>
+                            <input type="number" id="durasi-hari" value="4" min="1" max="14">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipe-akomodasi">Kelas Akomodasi</label>
+                        <select id="tipe-akomodasi">
+                            <option value="1">Homestay / Penginapan Lokal (Standar)</option>
+                            <option value="1.4">Hotel Bintang 3 / Eco-Resort (+40%)</option>
+                            <option value="2">Private Resort Mewah (+100%)</option>
+                        </select>
+                    </div>
+
+                    <div class="total-box">
+                        <span>Estimasi Total Biaya:</span>
+                        <h3 id="hasil-estimasi">Rp 14.400.000</h3>
+                        <small>*Belum termasuk tiket pesawat dari kota asal</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULIR KONTAK / BOOKING -->
+    <section id="kontak" class="section bg-dark text-white">
+        <div class="container contact-grid">
+            <div>
+                <h2>Siap Menjelajahi Papua?</h2>
+                <p>Konsultasikan jadwal penerbangan, perizinan wisata (Surat Jalan), dan paket custom bersama tim lokal kami.</p>
+                <div class="contact-details">
+                    <p>📍 Jl. Raya Sentani No. 45, Jayapura, Papua</p>
+                    <p>📞 +62 82251664332 (WhatsApp 24 Jam)</p>
+                    <p>✉️ ulla@pesonapapua.id</p>
+                </div>
+            </div>
+
+            <form id="booking-form" class="booking-card">
+                <h3>Formulir Permintaan Paket</h3>
+                <div class="form-group">
+                    <input type="text" id="nama" placeholder="Nama Lengkap Anda" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Alamat Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="telepon" placeholder="Nomor WhatsApp aktif" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="pesan" rows="3" placeholder="Rencana tanggal keberangkatan & destinasi yang diminati..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Kirim Permintaan Jadwal</button>
+                <p id="form-feedback" class="feedback-msg"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Pesona Papua Travel & Edukasi Budaya. Hak Cipta Dilindungi.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">TikTok</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DETAIL DESTINASI -->
+    <div id="detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Judul Destinasi</h2>
+            <p id="modal-desc">Deskripsi lengkap destinasi...</p>
+            <div class="modal-price" id="modal-price">Harga Paket</div>
+            <a href="#kontak" class="btn btn-primary" onclick="tutupModal()">Pesan Destinasi Ini</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
